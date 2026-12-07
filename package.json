@@ -1,0 +1,8 @@
+{
+  "name": "egor-tomilov-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site: nothing to build'",
+    "dev": "echo 'Open index.html directly or use any static server'"
+  }
+}

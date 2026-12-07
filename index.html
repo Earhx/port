@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Егор Томилов — сайты и Telegram-боты</title>
+  <meta name="description" content="Портфолио Егора Томилова: разработка сайтов и автоматизация через Telegram-ботов. Опыт 3 года.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="На главную">Егор Томилов</a>
+  <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Открыть меню">
+    <span></span><span></span>
+  </button>
+  <nav class="nav__menu" id="navMenu">
+    <a href="#about">Обо мне</a>
+    <a href="#work">Чем занимаюсь</a>
+    <a href="#projects">Проекты</a>
+    <a href="#contacts" class="btn btn--small">Связаться</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 1. Главная -->
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="hero__lead">Привет, я Егор Томилов</p>
+      <h1>Пишу сайты и&nbsp;Telegram-ботов, которые экономят время</h1>
+      <p class="hero__sub">Программист с опытом 3 года. Делаю сайты и автоматизирую рутину в Telegram.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#projects">Смотреть проекты</a>
+        <a class="btn btn--ghost" href="https://t.me/gg" target="_blank" rel="noopener">Написать в Telegram</a>
+      </div>
+    </div>
+
+    <div class="phone" aria-label="Пример диалога с ботом">
+      <div class="phone__bar">
+        <span class="phone__avatar">Б</span>
+        <div><strong>Бот Егора</strong><small>бот</small></div>
+      </div>
+      <div class="chat" id="chat">
+        <p class="msg msg--me">/start</p>
+        <p class="msg msg--bot">Привет! Я помогу заказать сайт или автоматизацию. Что нужно?</p>
+        <div class="msg-btns">
+          <span>Сайт</span><span>Бот</span>
+        </div>
+        <p class="msg msg--me">Сайт</p>
+        <p class="msg msg--bot">Принял. Егор ответит вам в Telegram.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Кто я -->
+  <section class="section" id="about">
+    <div class="wrap about">
+      <h2>Кто я</h2>
+      <div class="about__body">
+        <p>Меня зовут Егор Томилов, я программист. Три года пишу код: делаю сайты и ботов для Telegram, которые берут на себя повторяющуюся работу.</p>
+        <p>Мне нравится, когда результат можно открыть и сразу пользоваться: сайт быстро грузится и удобен с телефона, а бот отвечает без задержек.</p>
+        <dl class="facts">
+          <div><dt>3 года</dt><dd>в разработке</dd></div>
+          <div><dt>2 проекта</dt><dd>сайт и бот</dd></div>
+          <div><dt>Telegram</dt><dd>основной канал связи</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Чем занимаюсь -->
+  <section class="section section--tint" id="work">
+    <div class="wrap">
+      <h2>Чем занимаюсь</h2>
+      <div class="services">
+        <article class="service">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="4"/><path d="M5 17h38"/><circle cx="11" cy="13" r="1"/><circle cx="16" cy="13" r="1"/></svg>
+          <h3>Разработка сайтов</h3>
+          <p>Делаю сайты, которые одинаково удобно читать на телефоне и на компьютере: от визитки до многостраничного проекта.</p>
+        </article>
+        <article class="service">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 42 8 36 40 24 31 17 38v-9z"/><path d="m17 29 19-16"/></svg>
+          <h3>Автоматизация в Telegram</h3>
+          <p>Пишу ботов, которые принимают заявки, отвечают на частые вопросы и выполняют повторяющиеся действия вместо вас.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Проекты -->
+  <section class="section section--dark" id="projects">
+    <div class="wrap">
+      <h2>Мои проекты</h2>
+      <div class="projects">
+        <article class="project">
+          <div class="project__art project__art--site" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </div>
+          <h3>Сайт</h3>
+          <!-- TODO: впишите название и ссылку на свой сайт -->
+          <p>Адаптивный сайт: корректно выглядит на телефоне и компьютере.</p>
+          <a class="link" href="#contacts">Узнать подробнее</a>
+        </article>
+        <article class="project">
+          <div class="project__art project__art--bot" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </div>
+          <h3>Telegram-бот</h3>
+          <!-- TODO: впишите название бота и ссылку t.me/... -->
+          <p>Бот, который автоматизирует работу в Telegram и отвечает пользователям сам.</p>
+          <a class="link" href="#contacts">Узнать подробнее</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section class="section contacts" id="contacts">
+    <div class="wrap">
+      <h2>Давайте работать вместе</h2>
+      <p class="contacts__text">Опишите задачу в Telegram. Отвечу и предложу, как её решить.</p>
+      <a class="contacts__link" href="https://t.me/gg" target="_blank" rel="noopener">@gg</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© 2026 Егор Томилов</span>
+    <a href="#top">Наверх</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

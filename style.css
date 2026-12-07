@@ -40,6 +40,12 @@ h1{font-family:var(--display);font-weight:600;font-size:clamp(28px,4.4vw,48px);l
 .hero__sub{margin-top:22px;font-size:19px;color:var(--muted);max-width:480px}
 .hero__actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
 
+/* chips стека */
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.chips li{padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;
+  font-size:14px;font-weight:500;color:var(--muted);transition:color .2s,border-color .2s,transform .2s}
+.chips li:hover{color:var(--ink);border-color:var(--blue);transform:translateY(-2px)}
+
 /* phone chat */
 .phone{width:100%;max-width:340px;margin:0 auto;background:#fff;border-radius:32px;border:1px solid var(--line);
   box-shadow:0 30px 60px -30px rgba(16,27,51,.35);overflow:hidden}
@@ -70,10 +76,11 @@ h3{font-size:20px;font-weight:600;margin-bottom:10px}
 .facts dt{font-family:var(--display);font-weight:500;font-size:18px}
 .facts dd{color:var(--muted);font-size:14px;margin-top:4px}
 
-.services{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.service{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.service{background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px;transition:transform .25s,box-shadow .25s}
+.service:hover{transform:translateY(-6px);box-shadow:0 24px 48px -24px rgba(16,27,51,.25)}
 .service svg{width:48px;height:48px;fill:none;stroke:var(--blue-deep);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;margin-bottom:20px}
-.service p{color:var(--muted)}
+.service p{color:var(--muted);font-size:16px}
 
 .section--dark{background:var(--ink);color:#fff}
 .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
@@ -87,6 +94,12 @@ h3{font-size:20px;font-weight:600;margin-bottom:10px}
 .project__art--bot i:nth-child(1){width:60%;background:#2A3C6B}
 .project__art--bot i:nth-child(2){width:50%;align-self:flex-end;background:var(--blue)}
 .project__art--bot i:nth-child(3){width:70%}
+.project__art--data i:nth-child(1){width:80%;background:#2A3C6B}
+.project__art--data i:nth-child(2){width:55%;background:var(--sun)}
+.project__art--data i:nth-child(3){width:65%;background:#2A3C6B}
+.project__art--api i:nth-child(1){width:40%;background:var(--blue)}
+.project__art--api i:nth-child(2){width:40%;align-self:center;background:#2A3C6B}
+.project__art--api i:nth-child(3){width:40%;align-self:flex-end;background:var(--blue)}
 .link{color:var(--sun);font-weight:600;text-decoration:underline;text-underline-offset:4px}
 
 .contacts{text-align:center}
@@ -99,6 +112,9 @@ h3{font-size:20px;font-weight:600;margin-bottom:10px}
 .footer .wrap{display:flex;justify-content:space-between}
 
 /* tablet / mobile */
+@media (max-width:960px){
+  .services{grid-template-columns:repeat(2,1fr)}
+}
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;padding-top:40px;min-height:0;gap:40px}
   .about{grid-template-columns:1fr;gap:24px}
@@ -115,7 +131,8 @@ h3{font-size:20px;font-weight:600;margin-bottom:10px}
   .nav__menu a{padding:14px 0;font-size:17px}
   .nav__menu .btn{text-align:center;margin-top:8px}
   .services,.projects{grid-template-columns:1fr}
-  .facts{grid-template-columns:1fr 1fr}
+  .facts{grid-template-columns:1fr}
+  .facts div{border-top-width:3px}
   .hero__actions .btn{flex:1;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){

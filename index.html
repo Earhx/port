@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Егор Томилов — сайты и Telegram-боты</title>
-  <meta name="description" content="Портфолио Егора Томилова: разработка сайтов и автоматизация через Telegram-ботов. Опыт 3 года.">
+  <title>Егор Томилов — Fullstack-разработчик и архитектор автоматизации</title>
+  <meta name="description" content="Портфолио Егора Томилова: Fullstack-разработка, Telegram-боты и Mini Apps, автоматизация бизнес-процессов, Python, FastAPI, DevOps. Опыт 3 года.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,72 +19,95 @@
   </button>
   <nav class="nav__menu" id="navMenu">
     <a href="#about">Обо мне</a>
-    <a href="#work">Чем занимаюсь</a>
+    <a href="#skills">Навыки</a>
     <a href="#projects">Проекты</a>
     <a href="#contacts" class="btn btn--small">Связаться</a>
   </nav>
 </header>
 
 <main>
-  <!-- 1. Главная -->
+  <!-- Главная -->
   <section class="hero" id="top">
     <div class="hero__text">
-      <p class="hero__lead">Привет, я Егор Томилов</p>
-      <h1>Пишу сайты и&nbsp;Telegram-ботов, которые экономят время</h1>
-      <p class="hero__sub">Программист с опытом 3 года. Делаю сайты и автоматизирую рутину в Telegram.</p>
+      <p class="hero__lead">Привет! Меня зовут Егор Томилов</p>
+      <h1>Превращаю сложные бизнес-процессы в&nbsp;быстрые цифровые продукты</h1>
+      <p class="hero__sub">Fullstack-разработчик и архитектор систем автоматизации. 3 года создаю коммерческие веб-проекты, высоконагруженных Telegram-ботов и серверную инфраструктуру.</p>
       <div class="hero__actions">
         <a class="btn" href="#projects">Смотреть проекты</a>
         <a class="btn btn--ghost" href="https://t.me/gg" target="_blank" rel="noopener">Написать в Telegram</a>
       </div>
+      <ul class="chips" aria-label="Основной стек">
+        <li>Python</li><li>FastAPI</li><li>Aiogram</li><li>JavaScript</li><li>PostgreSQL</li><li>Docker</li>
+      </ul>
     </div>
 
     <div class="phone" aria-label="Пример диалога с ботом">
       <div class="phone__bar">
         <span class="phone__avatar">Б</span>
-        <div><strong>Бот Егора</strong><small>бот</small></div>
+        <div><strong>ИИ-ассистент</strong><small>бот</small></div>
       </div>
       <div class="chat" id="chat">
         <p class="msg msg--me">/start</p>
-        <p class="msg msg--bot">Привет! Я помогу заказать сайт или автоматизацию. Что нужно?</p>
+        <p class="msg msg--bot">Здравствуйте! Опишите задачу — я подберу решение и рассчитаю стоимость.</p>
         <div class="msg-btns">
-          <span>Сайт</span><span>Бот</span>
+          <span>Заказать сайт</span><span>Автоматизация</span>
         </div>
-        <p class="msg msg--me">Сайт</p>
-        <p class="msg msg--bot">Принял. Егор ответит вам в Telegram.</p>
+        <p class="msg msg--me">Автоматизация</p>
+        <p class="msg msg--bot">Принял! Заявка передана в CRM, документы сформированы. Егор свяжется с вами.</p>
       </div>
     </div>
   </section>
 
-  <!-- 2. Кто я -->
+  <!-- Обо мне -->
   <section class="section" id="about">
     <div class="wrap about">
-      <h2>Кто я</h2>
+      <h2>Обо мне</h2>
       <div class="about__body">
-        <p>Меня зовут Егор Томилов, я программист. Три года пишу код: делаю сайты и ботов для Telegram, которые берут на себя повторяющуюся работу.</p>
-        <p>Мне нравится, когда результат можно открыть и сразу пользоваться: сайт быстро грузится и удобен с телефона, а бот отвечает без задержек.</p>
+        <p>Меня зовут Егор Томилов, я Fullstack-разработчик и архитектор систем автоматизации с 3-летним опытом создания коммерческих веб-проектов, высоконагруженных Telegram-ботов и серверной инфраструктуры.</p>
+        <p>Моя главная специализация — превращать сложные бизнес-процессы в быстрые, отказоустойчивые цифровые продукты.</p>
         <dl class="facts">
-          <div><dt>3 года</dt><dd>в разработке</dd></div>
-          <div><dt>2 проекта</dt><dd>сайт и бот</dd></div>
-          <div><dt>Telegram</dt><dd>основной канал связи</dd></div>
+          <div><dt>3 года</dt><dd>коммерческой разработки</dd></div>
+          <div><dt>−80%</dt><dd>ручной работы менеджеров в проекте с ИИ-ботом</dd></div>
+          <div><dt>99+</dt><dd>баллов в Google PageSpeed у моих лендингов</dd></div>
         </dl>
       </div>
     </div>
   </section>
 
-  <!-- 3. Чем занимаюсь -->
-  <section class="section section--tint" id="work">
+  <!-- Навыки -->
+  <section class="section section--tint" id="skills">
     <div class="wrap">
-      <h2>Чем занимаюсь</h2>
+      <h2>Технологический стек и навыки</h2>
       <div class="services">
         <article class="service">
           <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="4"/><path d="M5 17h38"/><circle cx="11" cy="13" r="1"/><circle cx="16" cy="13" r="1"/></svg>
-          <h3>Разработка сайтов</h3>
-          <p>Делаю сайты, которые одинаково удобно читать на телефоне и на компьютере: от визитки до многостраничного проекта.</p>
+          <h3>Backend и архитектура (Python)</h3>
+          <p>Проектирую асинхронные сервисы и REST API на FastAPI и Django. Выстраиваю сложную бизнес-логику, работаю с очередями задач (Celery, Redis) и оптимизирую производительность под высокие нагрузки.</p>
         </article>
         <article class="service">
           <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 42 8 36 40 24 31 17 38v-9z"/><path d="m17 29 19-16"/></svg>
-          <h3>Автоматизация в Telegram</h3>
-          <p>Пишу ботов, которые принимают заявки, отвечают на частые вопросы и выполняют повторяющиеся действия вместо вас.</p>
+          <h3>Автоматизация и Telegram-экосистема</h3>
+          <p>Продвинутые боты на Aiogram и Telethon, Telegram Mini Apps. Интегрирую платежные шлюзы, CRM-системы, парсеры данных и генеративные нейросети (OpenAI API, Gemini API) для умной обработки запросов.</p>
+        </article>
+        <article class="service">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3"/><path d="M18 40h12m-6-6v6"/><path d="M20 16l-4 5 4 5m8-10 4 5-4 5"/></svg>
+          <h3>Frontend и веб-разработка</h3>
+          <p>Быстрые, отзывчивые интерфейсы на чистом HTML5, CSS3 и современном JavaScript (ES6+). Особое внимание — микроанимациям, доступности (a11y) и идеальному отображению на любых экранах.</p>
+        </article>
+        <article class="service">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="12" rx="16" ry="6"/><path d="M8 12v12c0 3.3 7.2 6 16 6s16-2.7 16-6V12"/><path d="M8 24v12c0 3.3 7.2 6 16 6s16-2.7 16-6V24"/></svg>
+          <h3>Базы данных и DevOps</h3>
+          <p>Проектирую реляционные БД (PostgreSQL, MySQL), пишу сложные SQL-запросы и настраиваю миграции. Администрирую Linux-серверы, разворачиваю проекты в Docker, настраиваю Nginx, SSL и CI/CD-пайплайны.</p>
+        </article>
+        <article class="service">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 20 24 6l18 14"/><path d="M10 20v20h28V20"/><path d="M20 40V28h8v12"/></svg>
+          <h3>Корпоративные системы (1С)</h3>
+          <p>Разработка и кастомизация конфигураций в среде 1С, настройка интеграций между учетными системами и внешними веб-сервисами.</p>
+        </article>
+        <article class="service">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v8m0 24v8M4 24h8m24 0h8"/><circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="3"/></svg>
+          <h3>Парсеры и мониторинг данных</h3>
+          <p>Отказоустойчивые комплексы скриптов для сбора, очистки и аналитики данных с десятков источников в реальном времени, с выгрузкой в базу и уведомлениями в мессенджер.</p>
         </article>
       </div>
     </div>
@@ -93,25 +116,39 @@
   <!-- Проекты -->
   <section class="section section--dark" id="projects">
     <div class="wrap">
-      <h2>Мои проекты</h2>
+      <h2>Опыт и проекты</h2>
       <div class="projects">
-        <article class="project">
-          <div class="project__art project__art--site" aria-hidden="true">
-            <i></i><i></i><i></i>
-          </div>
-          <h3>Сайт</h3>
-          <!-- TODO: впишите название и ссылку на свой сайт -->
-          <p>Адаптивный сайт: корректно выглядит на телефоне и компьютере.</p>
-          <a class="link" href="#contacts">Узнать подробнее</a>
-        </article>
         <article class="project">
           <div class="project__art project__art--bot" aria-hidden="true">
             <i></i><i></i><i></i>
           </div>
-          <h3>Telegram-бот</h3>
-          <!-- TODO: впишите название бота и ссылку t.me/... -->
-          <p>Бот, который автоматизирует работу в Telegram и отвечает пользователям сам.</p>
-          <a class="link" href="#contacts">Узнать подробнее</a>
+          <h3>Платформа автоматизации заявок и ИИ-ассистент в Telegram</h3>
+          <p>Экосистема для бизнеса: бот сам квалифицирует клиентов с помощью языковой модели, принимает оплату, формирует документы и передает данные в CRM. Ручная работа менеджеров сократилась на 80%.</p>
+          <a class="link" href="#contacts">Обсудить похожую задачу</a>
+        </article>
+        <article class="project">
+          <div class="project__art project__art--site" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </div>
+          <h3>Высокоскоростные веб-приложения и лендинги</h3>
+          <p>Серия адаптивных сайтов с интерактивными веб-интерфейсами, кастомной анимацией и мгновенной загрузкой — оценка 99+ в Google PageSpeed.</p>
+          <a class="link" href="#contacts">Обсудить похожую задачу</a>
+        </article>
+        <article class="project">
+          <div class="project__art project__art--data" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </div>
+          <h3>Парсеры и системы мониторинга данных</h3>
+          <p>Отказоустойчивый комплекс скриптов для сбора, очистки и аналитики данных с десятков веб-ресурсов в реальном времени. Автоматическая выгрузка отчетов в базу данных и уведомления в мессенджер.</p>
+          <a class="link" href="#contacts">Обсудить похожую задачу</a>
+        </article>
+        <article class="project">
+          <div class="project__art project__art--api" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </div>
+          <h3>Интеграция веб-сервисов и 1С</h3>
+          <p>Двусторонний обмен данными между интернет-витриной и внутренней базой 1С через защищенный API. Обновление цен и остатков полностью автоматизировано.</p>
+          <a class="link" href="#contacts">Обсудить похожую задачу</a>
         </article>
       </div>
     </div>

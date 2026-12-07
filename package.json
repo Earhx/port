@@ -2,7 +2,7 @@
   "name": "egor-tomilov-portfolio",
   "private": true,
   "scripts": {
-    "build": "echo 'Static site: nothing to build'",
+    "build": "mkdir -p dist && cp index.html style.css script.js dist/",
     "dev": "echo 'Open index.html directly or use any static server'"
   }
 }

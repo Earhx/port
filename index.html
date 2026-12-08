@@ -7,8 +7,8 @@
   <meta name="description" content="Портфолио Егора Томилова: Fullstack-разработка, Telegram-боты и Mini Apps, автоматизация бизнес-процессов, Python, FastAPI, DevOps. Опыт 3 года.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;450;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
   <meta property="og:image" content="https://bolt.new/static/og_default.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
@@ -16,164 +16,205 @@
 <body>
 
 <header class="nav" id="nav">
-  <a class="nav__logo" href="#top" aria-label="На главную">Егор Томилов</a>
-  <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Открыть меню">
-    <span></span><span></span>
-  </button>
+  <a class="nav__brand" href="#top" id="brandLink">
+    <span>Егор Томилов</span>
+    <svg width="17" height="14" viewBox="0 0 17 14" aria-hidden="true"><path d="M1 13.2c4.6-.4 8.4-2.6 11-6.4L15.6 1M9.6 1.4h6v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
   <nav class="nav__menu" id="navMenu">
     <a href="#about">Обо мне</a>
     <a href="#skills">Навыки</a>
     <a href="#projects">Проекты</a>
-    <a href="#contacts" class="btn btn--small">Связаться</a>
+    <a href="#contacts" class="btn btn--nav">Написать</a>
   </nav>
+  <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Открыть меню">
+    <span></span><span></span>
+  </button>
 </header>
 
-<main>
-  <!-- Главная -->
-  <section class="hero" id="top">
-    <div class="hero__text">
-      <p class="hero__lead">Привет! Меня зовут Егор Томилов</p>
-      <h1>Превращаю сложные бизнес-процессы в&nbsp;<span class="iridescent">быстрые цифровые продукты</span></h1>
-      <p class="hero__sub">Fullstack-разработчик и архитектор систем автоматизации. 3 года создаю коммерческие веб-проекты, высоконагруженных Telegram-ботов и серверную инфраструктуру.</p>
+<main id="top">
+  <!-- Hero: градиент от глубокого к светлому + живое поле глифов -->
+  <section class="hero" id="hero">
+    <canvas class="hero__field" id="glyphField" aria-hidden="true"></canvas>
+    <div class="hero__copy">
+      <p class="hero__kicker">Привет! Меня зовут Егор Томилов</p>
+      <h1 class="hero__title" id="heroTitle">Егор Томилов</h1>
+      <p class="hero__tagline">Fullstack-разработчик и архитектор<br>автоматизации бизнес-процессов</p>
       <div class="hero__actions">
-        <a class="btn" href="#projects">Смотреть проекты</a>
-        <a class="btn btn--ghost" href="https://t.me/pensioner_r" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn--accent" href="#contacts">Обсудить задачу</a>
+        <a class="btn btn--ghost" href="#projects">Смотреть проекты</a>
       </div>
       <ul class="chips" aria-label="Основной стек">
         <li>Python</li><li>FastAPI</li><li>Aiogram</li><li>JavaScript</li><li>PostgreSQL</li><li>Docker</li>
       </ul>
     </div>
-
-    <div class="phone" aria-label="Пример диалога с ботом">
-      <div class="phone__bar">
-        <span class="phone__avatar">Б</span>
-        <div><strong>ИИ-ассистент</strong><small>бот</small></div>
-      </div>
-      <div class="chat" id="chat">
-        <p class="msg msg--me">/start</p>
-        <p class="msg msg--bot">Здравствуйте! Опишите задачу — я подберу решение и рассчитаю стоимость.</p>
-        <div class="msg-btns">
-          <span>Заказать сайт</span><span>Автоматизация</span>
-        </div>
-        <p class="msg msg--me">Автоматизация</p>
-        <p class="msg msg--bot">Принял! Заявка передана в CRM, документы сформированы. Егор свяжется с вами.</p>
-      </div>
-    </div>
   </section>
 
-  <!-- Обо мне -->
-  <section class="section" id="about">
-    <div class="wrap about">
-      <h2>Обо мне</h2>
-      <div class="about__body">
-        <p>Меня зовут Егор Томилов, я Fullstack-разработчик и архитектор систем автоматизации с 3-летним опытом создания коммерческих веб-проектов, высоконагруженных Telegram-ботов и серверной инфраструктуры.</p>
-        <p>Моя главная специализация — превращать сложные бизнес-процессы в быстрые, отказоустойчивые цифровые продукты.</p>
-        <dl class="facts">
-          <div><dt>3 года</dt><dd>коммерческой разработки</dd></div>
-          <div><dt>−80%</dt><dd>ручной работы менеджеров в проекте с ИИ-ботом</dd></div>
-          <div><dt>99+</dt><dd>баллов в Google PageSpeed у моих лендингов</dd></div>
-        </dl>
+  <!-- Обо мне + цифры -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <h2 class="rise">Обо мне</h2>
+      <p class="intro rise">Меня зовут Егор Томилов, я Fullstack-разработчик и архитектор систем автоматизации с 3-летним опытом создания коммерческих веб-проектов, высоконагруженных Telegram-ботов и серверной инфраструктуры. Моя главная специализация — превращать сложные бизнес-процессы в быстрые, отказоустойчивые цифровые продукты.</p>
+      <div class="facts">
+        <div class="fact rise"><span class="fact__n">3 года</span><span class="fact__t">коммерческой разработки</span></div>
+        <div class="fact rise"><span class="fact__n">−80%</span><span class="fact__t">ручной работы менеджеров в проекте с ИИ-ботом</span></div>
+        <div class="fact rise"><span class="fact__n">99+</span><span class="fact__t">баллов в Google PageSpeed у моих лендингов</span></div>
       </div>
     </div>
   </section>
 
   <!-- Навыки -->
-  <section class="section section--tint" id="skills">
+  <section class="sec" id="skills">
     <div class="wrap">
-      <h2>Технологический стек и навыки</h2>
-      <div class="services">
-        <article class="service">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="4"/><path d="M5 17h38"/><circle cx="11" cy="13" r="1"/><circle cx="16" cy="13" r="1"/></svg>
+      <h2 class="rise">Технологический стек и навыки</h2>
+      <div class="features">
+        <article class="feature rise">
+          <div class="feature__mark">
+            <svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="4" transform="translate(14 12)" fill="none" stroke="url(#gA)" stroke-width="2.4"/><path d="M19 21h38" transform="translate(14 12)" stroke="url(#gA)" stroke-width="2.4"/></svg>
+          </div>
           <h3>Backend и архитектура (Python)</h3>
           <p>Проектирую асинхронные сервисы и REST API на FastAPI и Django. Выстраиваю сложную бизнес-логику, работаю с очередями задач (Celery, Redis) и оптимизирую производительность под высокие нагрузки.</p>
         </article>
-        <article class="service">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24 42 8 36 40 24 31 17 38v-9z"/><path d="m17 29 19-16"/></svg>
+        <article class="feature rise">
+          <div class="feature__mark">
+            <svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><path d="M6 24 42 8 36 40 24 31 17 38v-9z" transform="translate(14 12)" fill="none" stroke="url(#gA)" stroke-width="2.4" stroke-linejoin="round"/></svg>
+          </div>
           <h3>Автоматизация и Telegram-экосистема</h3>
           <p>Продвинутые боты на Aiogram и Telethon, Telegram Mini Apps. Интегрирую платежные шлюзы, CRM-системы, парсеры данных и генеративные нейросети (OpenAI API, Gemini API) для умной обработки запросов.</p>
         </article>
-        <article class="service">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3"/><path d="M18 40h12m-6-6v6"/><path d="M20 16l-4 5 4 5m8-10 4 5-4 5"/></svg>
+        <article class="feature rise">
+          <div class="feature__mark">
+            <svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><rect x="6" y="8" width="36" height="26" rx="3" transform="translate(14 12)" fill="none" stroke="url(#gA)" stroke-width="2.4"/><path d="M20 16l-4 5 4 5m8-10 4 5-4 5" transform="translate(14 12)" fill="none" stroke="url(#gA)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
           <h3>Frontend и веб-разработка</h3>
-          <p>Быстрые, отзывчивые интерфейсы на чистом HTML5, CSS3 и современном JavaScript (ES6+). Особое внимание — микроанимациям, доступности (a11y) и идеальному отображению на любых экранах.</p>
+          <p>Быстрые, отзывчивые интерфейсы на чистом HTML5, CSS3 и современном JavaScript (ES6+). Особое внимание — микроанимациям, доступности и идеальному отображению на любых экранах.</p>
         </article>
-        <article class="service">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="12" rx="16" ry="6"/><path d="M8 12v12c0 3.3 7.2 6 16 6s16-2.7 16-6V12"/><path d="M8 24v12c0 3.3 7.2 6 16 6s16-2.7 16-6V24"/></svg>
+        <article class="feature rise">
+          <div class="feature__mark">
+            <svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><ellipse cx="24" cy="12" rx="16" ry="6" transform="translate(14 12)" fill="none" stroke="url(#gA)" stroke-width="2.4"/><path d="M8 12v12c0 3.3 7.2 6 16 6s16-2.7 16-6V12M8 24v12c0 3.3 7.2 6 16 6s16-2.7 16-6V24" transform="translate(14 12)" fill="none" stroke="url(#gA)" stroke-width="2.4"/></svg>
+          </div>
           <h3>Базы данных и DevOps</h3>
           <p>Проектирую реляционные БД (PostgreSQL, MySQL), пишу сложные SQL-запросы и настраиваю миграции. Администрирую Linux-серверы, разворачиваю проекты в Docker, настраиваю Nginx, SSL и CI/CD-пайплайны.</p>
         </article>
-        <article class="service">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 20 24 6l18 14"/><path d="M10 20v20h28V20"/><path d="M20 40V28h8v12"/></svg>
+        <article class="feature rise">
+          <div class="feature__mark">
+            <svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><path d="M6 20 24 6l18 14M10 20v20h28V20M20 40V28h8v12" transform="translate(14 12)" fill="none" stroke="url(#gA)" stroke-width="2.4" stroke-linejoin="round"/></svg>
+          </div>
           <h3>Корпоративные системы (1С)</h3>
           <p>Разработка и кастомизация конфигураций в среде 1С, настройка интеграций между учетными системами и внешними веб-сервисами.</p>
         </article>
-        <article class="service">
-          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4v8m0 24v8M4 24h8m24 0h8"/><circle cx="24" cy="24" r="9"/><circle cx="24" cy="24" r="3"/></svg>
+        <article class="feature rise">
+          <div class="feature__mark">
+            <svg width="76" height="76" viewBox="0 0 76 76" aria-hidden="true"><path d="M24 4v8m0 24v8M4 24h8m24 0h8" transform="translate(14 12)" stroke="url(#gA)" stroke-width="2.4" stroke-linecap="round"/><circle cx="38" cy="36" r="9" fill="none" stroke="url(#gA)" stroke-width="2.4"/><circle cx="38" cy="36" r="3" fill="none" stroke="url(#gA)" stroke-width="2.4"/></svg>
+          </div>
           <h3>Парсеры и мониторинг данных</h3>
           <p>Отказоустойчивые комплексы скриптов для сбора, очистки и аналитики данных с десятков источников в реальном времени, с выгрузкой в базу и уведомлениями в мессенджер.</p>
         </article>
       </div>
     </div>
+    <svg width="0" height="0" aria-hidden="true"><defs><linearGradient id="gA" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFB25A"/><stop offset="1" stop-color="#F4570E"/></linearGradient></defs></svg>
   </section>
 
-  <!-- Проекты -->
-  <section class="section section--dark" id="projects">
+  <!-- Проекты: раскрывающиеся строки -->
+  <section class="sec" id="projects">
     <div class="wrap">
-      <h2>Опыт и проекты</h2>
-      <div class="projects">
-        <article class="project">
-          <div class="project__art project__art--bot" aria-hidden="true">
-            <i></i><i></i><i></i>
+      <h2 class="rise">Опыт и проекты</h2>
+      <ol class="rows rise">
+        <li class="row">
+          <button class="row__btn" aria-expanded="false" aria-controls="pr0">
+            <span class="row__time">Telegram<i>ИИ + CRM</i></span>
+            <span class="row__body">
+              <span class="row__title">Платформа автоматизации заявок и ИИ-ассистент</span>
+              <span class="row__who">Aiogram · OpenAI API · FastAPI · CRM</span>
+            </span>
+            <span class="row__chev" aria-hidden="true"></span>
+          </button>
+          <div class="row__more" id="pr0" role="region">
+            <div class="row__inner">
+              <p>Экосистема для бизнеса: бот сам квалифицирует клиентов с помощью языковой модели, принимает оплату, формирует документы и передает данные в CRM. Ручная работа менеджеров сократилась на 80%.</p>
+              <a class="link" href="https://t.me/pensioner_r" target="_blank" rel="noopener">Обсудить похожую задачу</a>
+            </div>
           </div>
-          <h3>Платформа автоматизации заявок и ИИ-ассистент в Telegram</h3>
-          <p>Экосистема для бизнеса: бот сам квалифицирует клиентов с помощью языковой модели, принимает оплату, формирует документы и передает данные в CRM. Ручная работа менеджеров сократилась на 80%.</p>
-          <a class="link" href="#contacts">Обсудить похожую задачу</a>
-        </article>
-        <article class="project">
-          <div class="project__art project__art--site" aria-hidden="true">
-            <i></i><i></i><i></i>
+        </li>
+        <li class="row">
+          <button class="row__btn" aria-expanded="false" aria-controls="pr1">
+            <span class="row__time">Web<i>PageSpeed 99+</i></span>
+            <span class="row__body">
+              <span class="row__title">Высокоскоростные веб-приложения и лендинги</span>
+              <span class="row__who">HTML5 · CSS3 · JavaScript ES6+</span>
+            </span>
+            <span class="row__chev" aria-hidden="true"></span>
+          </button>
+          <div class="row__more" id="pr1" role="region">
+            <div class="row__inner">
+              <p>Серия адаптивных сайтов с интерактивными веб-интерфейсами, кастомной анимацией и мгновенной загрузкой — оценка 99+ в Google PageSpeed.</p>
+              <a class="link" href="https://t.me/pensioner_r" target="_blank" rel="noopener">Обсудить похожую задачу</a>
+            </div>
           </div>
-          <h3>Высокоскоростные веб-приложения и лендинги</h3>
-          <p>Серия адаптивных сайтов с интерактивными веб-интерфейсами, кастомной анимацией и мгновенной загрузкой — оценка 99+ в Google PageSpeed.</p>
-          <a class="link" href="#contacts">Обсудить похожую задачу</a>
-        </article>
-        <article class="project">
-          <div class="project__art project__art--data" aria-hidden="true">
-            <i></i><i></i><i></i>
+        </li>
+        <li class="row">
+          <button class="row__btn" aria-expanded="false" aria-controls="pr2">
+            <span class="row__time">Data<i>реальное время</i></span>
+            <span class="row__body">
+              <span class="row__title">Парсеры и системы мониторинга данных</span>
+              <span class="row__who">Python · PostgreSQL · уведомления в мессенджер</span>
+            </span>
+            <span class="row__chev" aria-hidden="true"></span>
+          </button>
+          <div class="row__more" id="pr2" role="region">
+            <div class="row__inner">
+              <p>Отказоустойчивый комплекс скриптов для сбора, очистки и аналитики данных с десятков веб-ресурсов в реальном времени. Автоматическая выгрузка отчетов в базу данных и уведомления в мессенджер.</p>
+              <a class="link" href="https://t.me/pensioner_r" target="_blank" rel="noopener">Обсудить похожую задачу</a>
+            </div>
           </div>
-          <h3>Парсеры и системы мониторинга данных</h3>
-          <p>Отказоустойчивый комплекс скриптов для сбора, очистки и аналитики данных с десятков веб-ресурсов в реальном времени. Автоматическая выгрузка отчетов в базу данных и уведомления в мессенджер.</p>
-          <a class="link" href="#contacts">Обсудить похожую задачу</a>
-        </article>
-        <article class="project">
-          <div class="project__art project__art--api" aria-hidden="true">
-            <i></i><i></i><i></i>
+        </li>
+        <li class="row">
+          <button class="row__btn" aria-expanded="false" aria-controls="pr3">
+            <span class="row__time">1С<i>интеграции</i></span>
+            <span class="row__body">
+              <span class="row__title">Интеграция веб-сервисов и 1С</span>
+              <span class="row__who">REST API · обмен данными · автоматизация цен</span>
+            </span>
+            <span class="row__chev" aria-hidden="true"></span>
+          </button>
+          <div class="row__more" id="pr3" role="region">
+            <div class="row__inner">
+              <p>Двусторонний обмен данными между интернет-витриной и внутренней базой 1С через защищенный API. Обновление цен и остатков полностью автоматизировано.</p>
+              <a class="link" href="https://t.me/pensioner_r" target="_blank" rel="noopener">Обсудить похожую задачу</a>
+            </div>
           </div>
-          <h3>Интеграция веб-сервисов и 1С</h3>
-          <p>Двусторонний обмен данными между интернет-витриной и внутренней базой 1С через защищенный API. Обновление цен и остатков полностью автоматизировано.</p>
-          <a class="link" href="#contacts">Обсудить похожую задачу</a>
-        </article>
-      </div>
+        </li>
+      </ol>
     </div>
   </section>
 
   <!-- Контакты -->
-  <section class="section contacts" id="contacts">
-    <div class="wrap">
-      <h2 class="iridescent">Давайте работать вместе</h2>
-      <p class="contacts__text">Опишите задачу в Telegram. Отвечу и предложу, как её решить.</p>
-      <a class="contacts__link" href="https://t.me/pensioner_r" target="_blank" rel="noopener">@pensioner_r</a>
+  <section class="band" id="contacts">
+    <canvas class="band__field" id="bandField" aria-hidden="true"></canvas>
+    <div class="wrap band__grid">
+      <div class="band__copy">
+        <span class="kicker kicker--light">Контакты</span>
+        <h2>Давайте работать вместе</h2>
+        <p class="band__sub">Опишите задачу в Telegram. Отвечу и предложу, как её решить.</p>
+        <a class="band__link" href="https://t.me/pensioner_r" target="_blank" rel="noopener">@pensioner_r</a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="wrap">
-    <span>© 2026 Егор Томилов</span>
-    <a href="#top">Наверх</a>
+  <div class="wrap footer__grid">
+    <span class="footer__brand">Егор Томилов</span>
+    <nav class="footer__links">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <span class="footer__note">© 2026 Егор Томилов</span>
   </div>
+  <div class="footer__word" aria-hidden="true">Егор</div>
 </footer>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
